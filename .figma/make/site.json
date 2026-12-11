@@ -1,0 +1,10 @@
+{
+  "description": "Collects customer details and presents them in a polished, professional website tailored to their needs.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
